@@ -30,6 +30,7 @@ Este é um projeto de **RPA (Robotic Process Automation)** que transforma o What
 Certifique-se de ter o Python instalado e execute:
 ```bash
 pip install -r requirements.txt
+```
 
 2. Prepare o ambiente
 O bot criará automaticamente uma pasta chamada chrome-data. Ela serve para salvar sua sessão do WhatsApp, assim você não precisa ler o QR Code toda vez que iniciar o script.
