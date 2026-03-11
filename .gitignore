@@ -1,0 +1,9 @@
+# Perfil do Chrome (Sessão do WhatsApp)
+chrome-data/
+
+# Banco de dados local
+chatbot_data.db
+
+# Python cache
+__pycache__/
+*.pyc
